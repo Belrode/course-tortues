@@ -1,0 +1,10 @@
+# Fichiers compilés
+out/
+*.class
+
+# Sauvegardes du jeu (créées au lancement)
+donnees/
+
+# IntelliJ IDEA
+.idea/
+*.iml
